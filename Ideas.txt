@@ -1,0 +1,18 @@
+Walking Simulator
+-Varios niveles
+-Exploración de entorno
+--De bosque a ciudad (progresión)
+--Progresión de entorno basada en tiempo (urbanización)
+-Recolección de objetos: Cumplir objetivos
+--Posibles elementos dañinos
+--Elementos naturales para la progresión: Recolección de bellotas en distintos árboles
+--Objetivo único para la progresión de nivel: Llevar el objeto de un sitio a otro
+
+-Tipo de personaje: Ardilla (principal)/ Ser humano (enemigo) ¿Hasta el último nivel?/Zorro (enemigo)
+-Mecánicas:
+--Movimiento (clásico movimiento en tercera persona/La ardilla trepa)
+--Robo (la ardilla puede robar objetos)
+--Recolección (objetivo/alimento/elementos dañinos)
+--Tiempo (basado en el hambre y los objetos que recolecta)
+
+-¡Vista en tercera persona!
