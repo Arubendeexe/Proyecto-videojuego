@@ -48,7 +48,21 @@ Walking Simulator (**RUN, SQUIRREL!**)
 
 
 
+Plan A: Plataformeo con ardilla, ir de punto A al punto B y regresar por un entorno diferente. Conservamos la mecánica de trepar. Mecánica de tiempo con los daños de objetos residuales.
 
+\--Assets: Modelo 3D (con rigging y animación) de ardilla. Modelo 3D de escenario y entorno (landscape/modelo 3D de árboles/modelo 3D de edificios). Modelos 3D de objetos del entorno (bellotas, basura, etc.)
+
+
+
+Plan B: Plataformeo con ardilla, ir de punto A al punto B. Mecánica de tiempo.
+
+\--Assets: Modelo 3D (con rigging) de ardilla. Modelo 3D de escenario y entorno (landscape/modelo 3D de árboles y edificios). Modelos 3D del entorno (bellotas, basura, etc.)
+
+
+
+Plan C: Plataformeo con "ardilla", ir de punto A al punto B sin ser capturado por otros humanos. Mecánica de tiempo y de caza.
+
+\--Uso de Metahuman (esqueletos compartidos). Modelo 3D de escenario y entorno. Modelos 3D del entorno.
 
 
 
