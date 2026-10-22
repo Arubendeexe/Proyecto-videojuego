@@ -1,4 +1,4 @@
-Walking Simulator
+Walking Simulator (**RUN, SQUIRREL!**)
 
 \-**Varios niveles**
 
@@ -38,7 +38,7 @@ Walking Simulator
 
 \--Condición de victoria: Llevar todo al punto de inicio
 
-\--Condiciones de derrota: Se acaba el tiempo/Te asalta un enemigo ambiental (zorro)/¿Consumir demasiados residuos?
+\--Condiciones de derrota: Se acaba el tiempo/Te asalta un enemigo ambiental (zorro)/Consumir demasiados residuos
 
 
 
