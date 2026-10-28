@@ -1,0 +1,17 @@
+ARQUITECTURA
+
+
+-La Ardilla tiene la capacidad de moverse, trepar y coger objetos
+
+-Los objetos coleccionables o consumibles se destruirían cuando la ardilla los cogiera
+
+-La barra de tiempo desciende de manera progresiva 
+
+-Los objetos consumibles aumentarían la barra de tiempo
+
+-Se terminaría la partida si la ardilla coge un objeto no consumible o que caiga desde mucha altura
+
+-El juego tiene la opción de continuar la partida o volver a la pantalla de inicio en caso de que se terminara la partida (UI System)
+
+-Posible modulo de objetos donde los objetos caigan o rueden
+
