@@ -1,3 +1,4 @@
 Build/Windows/RUN_SQUIRREL/Content/Paks/*.ucas filter=lfs diff=lfs merge=lfs -text
 Build/Windows/RUN_SQUIRREL/Binaries/Win64/*.exe filter=lfs diff=lfs merge=lfs -text
 Build/Windows/RUN_SQUIRREL/Binaries/Win64/*.pdb filter=lfs diff=lfs merge=lfs -text
+Build/** filter=lfs diff=lfs merge=lfs -text
